@@ -1,0 +1,87 @@
+
+@import url('https://fonts.googleapis.com/css2?family=Poppins:ital,wght@0,100;0,200;0,300;0,400;0,500;0,600;0,700;0,800;0,900;1,100;1,200;1,300;1,400;1,500;1,600;1,700;1,800;1,900&display=swap');
+
+
+
+*{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+
+
+
+
+.red, .hero-red, .div2-red{
+background-color: #ff5757;
+border-radius: 10px;
+font-family: "Poppins", sans-serif;
+height: 75px;
+width: 150px;
+padding: 5px;
+}
+
+.white, .hero-white, .div2-red{
+  background-color: white;
+  border-radius: 5px;
+  font-size: 15px;
+  font-family: "Poppins", sans-serif;
+  color: #ff5757;
+  height: 75px;
+  width: 150px;
+  border-radius: 10px;
+}
+ .hero{
+    background-color: gray;
+    border: 2px solid black;
+    width: 600px;
+    padding: 100px, 150px;
+    height: 200px;
+    display: flex;
+    justify-content: space-evenly;
+    align-items: center;
+ }
+.div2{
+border: 2px solid #ff5757;
+width: 500px;
+height: 300px;
+padding: 20px 30px; 
+gap: 10px;
+
+
+
+}
+
+.paragraph{
+color: gray;
+font-style: italic;
+padding-bottom: 30px;
+} 
+
+.red-small{
+  background-color: #ff5757;
+height: 50px;
+width: 100px;
+border-radius: 10px;
+
+
+}
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
